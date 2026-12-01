@@ -1,41 +1,30 @@
-# Hey there, I'm Eoghan 👋
+# Hey, I'm Eoghan 👋
 
-I'm a developer and customer experience expert, easing back into code after a
-bit of time away.
+**Small tools. Real problems.**
 
-## A bit about me:
+I'm an independent maker and developer based in Cork, Ireland, with a background in technical support and web technology. I build small, practical software products that make everyday digital life a little easier.
 
-🔭 Revisiting old projects like **Lynksy** & **Tracker of Thieves**  
-🌱 Currently learning **Ruby** and re-exploring **Python**  
-🤝 Open to collaborating on interesting or fun side projects
+## What I'm building
 
-## What am I working on?
+| Product | What it does |
+| --- | --- |
+| **Blurb’d** | A local-first browser text expander. Less typing, more doing. |
+| **simplyplain.** | An embeddable widget that makes important website policies easier to understand. |
 
-**Learning Ruby** and re-exploring Python to rebuild my coding fluency.  
-Tinkering with personal projects and rebuilding some of my old favourites as a
-way to get comfortable again.
+Both products are currently in development. Explore interactive previews on [sullie.dev](https://sullie.dev/).
 
-## Future Projects:
+## How I build
 
-- 🏠 Home server automation & tooling
-- ⚙️ Exploring new frameworks and building with them
-- 🧪 Continued experiments with small tools and services
+- **Keep it small.** Focused, useful products that solve real problems.
+- **Respect the user.** Privacy and simplicity by design.
+- **Make it approachable.** Thoughtful interfaces without unnecessary complexity.
 
-> 💡 After a break from development, I'm taking things one step at a time —
-> relearning, rebuilding, and rediscovering why I love code.
+## Let's talk software
 
-### Connect with me on:
+Feedback, ideas, or just a hello — I'd love to hear from you.
 
-[<img align="left" alt="Portfolio" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="Twitter | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="LinkedIn | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Instagram | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+[Portfolio](https://sullie.dev/) · [Get in touch](https://sullie.dev/contact/) · [LinkedIn](https://www.linkedin.com/in/eoghanosull/)
 
-<!-- <img align="left" alt="Sullie.dev's Github Stats" src="https://github-readme-stats.codestackr.vercel.app/api?username=sullie-dev&show_icons=true&hide_border=true" /> -->
+---
 
-[website]: https://sullie.dev
-[lynksy]: https://lynksy.me
-[tot]: https://tracker-of-thieves.vercel.app/
-[twitter]: https://twitter.com/sullie_dev
-[instagram]: https://instagram.com/sullie.dev
-[linkedin]: https://linkedin.com/in/sullie-dev
+*Independently built in Ireland 🇮🇪*
